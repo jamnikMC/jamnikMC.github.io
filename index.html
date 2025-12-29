@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Moja Strona</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #0f0f14;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        header {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #6a00ff, #00c3ff);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 40px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            max-width: 600px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 35px;
+            background: #0f0f14;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #ffffff;
+            color: #000;
+        }
+
+        section {
+            padding: 80px 10%;
+        }
+
+        section h2 {
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: #1b1b25;
+            padding: 30px;
+            border-radius: 20px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            background: #232332;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #0a0a0f;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div>
+            <h1>Witaj na mojej stronie 👋</h1>
+            <p>
+                To jest moja osobista strona internetowa. 
+                Znajdziesz tu moje projekty, rzeczy które robię i to, co mnie jara.
+            </p>
+            <a href="#about" class="btn">Zobacz więcej</a>
+        </div>
+    </header>
+
+    <section id="about">
+        <h2>O mnie</h2>
+        <p>
+            Jestem twórcą, graczem i osobą, która lubi robić rzeczy po swojemu.
+            Ta strona to mój mały kawałek internetu.
+        </p>
+    </section>
+
+    <section>
+        <h2>Co tu znajdziesz?</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>🎮 Projekty</h3>
+                <p>Moje rzeczy związane z grami, serwerami i pomysłami.</p>
+            </div>
+
+            <div class="card">
+                <h3>🎥 YouTube</h3>
+                <p>Filmy, pomysły i content, który tworzę.</p>
+            </div>
+
+            <div class="card">
+                <h3>🚀 Kontakt</h3>
+                <p>Sposoby, żeby się ze mną odezwać.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        © 2025 • Moja Strona • Wszystkie prawa zastrzeżone
+    </footer>
+
+</body>
+</html>
